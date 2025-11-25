@@ -1,0 +1,13 @@
+[Unit]
+Description=Monitor test process
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/monitor_test.sh
+Restart=no
+
+[Install]
+WantedBy=multi-user.target
+
+
